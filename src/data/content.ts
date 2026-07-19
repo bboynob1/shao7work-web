@@ -92,7 +92,7 @@ interface PageDescription {
 }
 
 export const pageDescription: PageDescription = {
-	index: 'SQ - 作品 - 博客 - 文档',
+	index: 'SQ - Deploy test 2026-07-20',
 	project: '这里会展示我的项目、Demo 和作品。',
 	about: '个人介绍、技术方向、联系方式和网站说明。',
 	blog: '记录学习笔记、项目复盘和一些想法。',
