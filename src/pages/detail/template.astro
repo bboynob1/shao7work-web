@@ -1,0 +1,64 @@
+---
+import DetailHeader from "../../components/DetailHeader.astro";
+import DetailPostLayout from "../../layouts/DetailPostLayout.astro";
+import CallToAction from "../../components/CallToAction.astro";
+---
+<DetailPostLayout
+	title="项目详情模板 | SQ"
+	description="这是一个项目详情页模板，用于展示项目背景、功能、技术栈和预览内容。"
+	keywords="SQ,项目详情,作品集"
+>
+	<div class="post">
+		<main class="post-wrapper">
+			<DetailHeader
+				tag="PROJECT"
+				description="这里填写项目的一句话简介。">
+				<h1 class="font-type">
+					项目详情模板
+				</h1>
+			</DetailHeader>
+
+			<section>
+				<div class="content">
+					<div class="row desc">
+						<div class="col-1a">
+							<h3 class="post-title">项目概述</h3>
+							<p class="post-desc">
+								这里填写项目背景、目标用户、主要功能、技术栈和你在项目中负责的部分。
+							</p>
+						</div>
+						<div class="col-1a">
+							<div class="btn">
+								<CallToAction href="/" target="_self">
+									返回首页
+								</CallToAction>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section class="preview">
+				<div class="placeholder">
+					项目截图或演示内容放在这里
+				</div>
+			</section>
+		</main>
+	</div>
+</DetailPostLayout>
+
+<style>
+.btn{
+	display: flex;
+	gap: 16px;
+}
+.placeholder{
+	align-items: center;
+	border: 1px dashed var(--color-700);
+	border-radius: 8px;
+	color: var(--color-400);
+	display: flex;
+	min-height: 260px;
+	justify-content: center;
+	text-align: center;
+}
+</style>

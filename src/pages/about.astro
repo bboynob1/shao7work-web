@@ -1,0 +1,81 @@
+---
+import { Image } from 'astro:assets';
+import BlogPostLayout from "../layouts/BlogPostLayout.astro";
+import SectionHeader from "../components/SectionHeader.astro";
+import CallToAction from "../components/CallToAction.astro";
+import {pageTag, pageDescription,aboutTdk} from '../data/content';
+import myPortrait from "../assets/portrait.jpg";
+---
+<BlogPostLayout
+	title={aboutTdk.title || ''}
+	description = {aboutTdk.description || ''}
+	keywords = {aboutTdk.keywords || ''}
+>
+
+	<div class="post">
+		<main class="post-wrapper about">
+			<SectionHeader
+				tag={pageTag.about}
+				description={pageDescription.about}>
+				 网站介绍
+			</SectionHeader>
+			<section class="border-top" style="padding-top: 2rem;">
+				<div class="content">
+					<div>
+						<Image src={myPortrait} alt="portrait" width="88" height="88" class="portrait">
+					</div>
+					<p>
+						我是 <strong style="font-size:1.2em">SQ</strong>，这里填写你的身份介绍。
+					</p>
+					<p>
+						这个网站用于记录个人作品、学习笔记、项目文档和博客内容。
+					</p>
+
+				</div>
+			</section>
+			<section>
+				<h3 class="post-title">关于我</h3>
+				<div class="content">
+					<p>
+						这里填写更完整的个人介绍，例如技术方向、正在学习的内容、项目经历或创作方向。
+					</p>
+					<p>
+						你可以把这段改成 2-3 段，让访问者快速了解你是谁、你在做什么、这个网站会更新什么。
+					</p>
+					<p style="margin-top:24px;">
+						<CallToAction
+						target="_self"
+						href="mailto:992383398@qq.com"
+						>
+							联系我
+						</CallToAction>
+					</p>
+				</div>
+			</section>
+		</main>
+	</div>
+</BlogPostLayout>
+
+<style>
+	.about {
+		display: flex;
+		flex-direction: column;
+		margin:0 auto;
+	}
+	p{
+		margin:0.75rem 0;
+	}
+	figure{
+		margin:2rem 0;
+	}
+	img{max-width: 100%;}
+	.portrait{
+		border-radius: 100px;
+		margin:12px 0 12px;
+		overflow: hidden;
+		text-align: left;
+	}
+	a, a:link{
+		color:var(--color-blue);
+	}
+</style>

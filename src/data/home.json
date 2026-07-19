@@ -1,0 +1,14 @@
+[
+	{
+		"id": "template-card",
+		"cover": "/assets/cover/Ori.jpg",
+		"title": "作品卡片模板",
+		"desc": "这里填写项目或作品的一句话介绍。",
+		"url": "",
+		"detail": "/detail/template/",
+		"category": "recommend,project",
+		"tag": "Template",
+		"date": "2026-07-18",
+		"mark": true
+	}
+]
