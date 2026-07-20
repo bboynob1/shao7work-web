@@ -10,5 +10,17 @@
 		"tag": "Template",
 		"date": "2026-07-18",
 		"mark": true
+	},
+	{
+		"id": "deploy-test-card",
+		"cover": "/assets/cover/cover-todo.jpg",
+		"title": "自动部署测试卡片",
+		"desc": "如果你在网站首页看到这张卡片，说明 push 后自动部署成功。",
+		"url": "",
+		"detail": "/detail/template/",
+		"category": "recommend,project",
+		"tag": "Deploy Test",
+		"date": "2026-07-20",
+		"mark": true
 	}
 ]
