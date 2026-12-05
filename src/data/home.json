@@ -22,5 +22,17 @@
 		"tag": "Deploy Test",
 		"date": "2026-07-20",
 		"mark": true
+	},
+	{
+		"id": "Godot_main",
+		"cover": "/assets/cover/godot_icon.svg",
+		"title": "Godot开发记录",
+		"desc": "Godot开发/学习记录，全部项目在此",
+		"url": "",
+		"detail": "/blog/Godot_blog/",
+		"category": "recommend,project",
+		"tag": "Godot",
+		"date": "2026-12-05",
+		"mark": true
 	}
 ]
