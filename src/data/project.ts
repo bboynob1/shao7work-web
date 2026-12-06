@@ -8,6 +8,11 @@ export interface ProjectItem {
 	url?: string;
 	tags?: string[];
 	cover?: string[];
+	videos?: {
+		type: 'bilibili';
+		src: string;
+		title?: string;
+	}[];
 }
 
 export const projectItems: ProjectItem[] = [

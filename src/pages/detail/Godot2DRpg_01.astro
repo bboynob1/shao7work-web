@@ -1,0 +1,93 @@
+---
+import DetailHeader from "../../components/DetailHeader.astro";
+import DetailPostLayout from "../../layouts/DetailPostLayout.astro";
+import CallToAction from "../../components/CallToAction.astro";
+---
+<DetailPostLayout
+	title="项目01：2D角色扮演|像素风"
+	description="开发2D像素风角色扮演游戏，包含所有RPG应该具备的基础功能"
+	keywords="Godot,2D,RPG.像素风，Godot学习"
+>
+	<div class="post">
+		<main class="post-wrapper">
+			<DetailHeader
+				tag="PROJECT"
+				description="参考教程Bilibili:BV1NWKQ6gE1C">
+				<h1 class="font-type">
+					启动日期:2026-1206
+				</h1>
+			</DetailHeader>
+
+			<section>
+				<div class="content">
+					<div class="row desc">
+						<div class="col-1a">
+							<h3 class="post-title">项目概述</h3>
+							<p class="post-desc">
+								参考Bilibili教程:BV1NWKQ6gE1C
+								学习周期:2026-1206~2026-1212
+									课程大纲:
+									根据角色移动状态播放对应动画
+									1.搭建 Finite State Machine（FSM）有限状态机系统
+									2.制作角色血量系统
+									3.使用 TileMaps 完成关卡搭建
+									4.通过规则自动生成 TileMaps 地图
+									5.制作可交互界面
+									6.熟练掌握各类 UI 界面制作方法
+									7.搭建功能完整的背包系统
+									8.实现装备穿戴系统
+									9.自定义各类游戏道具
+									10.通过属性动态更新玩家角色数值
+									11.制作敌人生成区域
+									12.基于状态机制开发敌人 AI 逻辑
+									13.搭建敌人掉落战利品系统
+									14.制作带有专属特效的技能
+									15.通过快捷栏装配切换技能
+									16.在游戏场景内添加 NPC 角色
+									17.实现 NPC 自主移动逻辑
+									18.搭建对话交互系统
+									19.制作功能齐全的商店系统
+									20.搭建完整道具合成系统
+									21.开发全套任务系统
+									22.熟练运用 Autoload 自动加载节点
+									23.搭建全局音效系统
+									24.编写整洁、易扩展的通用代码，可直接复用至你自己的项目
+									25.吃透节点、信号、组合复用、场景继承核心用法
+									26.搭建稳固、拓展性强的项目底层架构
+							</p>
+						</div>
+						<div class="col-1a">
+							<div class="btn">
+								<CallToAction href="/" target="_self">
+									返回首页
+								</CallToAction>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section class="preview">
+				<div class="placeholder">
+					项目截图或演示内容放在这里
+				</div>
+			</section>
+		</main>
+	</div>
+</DetailPostLayout>
+
+<style>
+.btn{
+	display: flex;
+	gap: 16px;
+}
+.placeholder{
+	align-items: center;
+	border: 1px dashed var(--color-700);
+	border-radius: 8px;
+	color: var(--color-400);
+	display: flex;
+	min-height: 260px;
+	justify-content: center;
+	text-align: center;
+}
+</style>

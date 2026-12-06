@@ -8,10 +8,11 @@ const images = import.meta.glob<{ default: ImageMetadata }>(
 ---
 {
 	reversedItems.map((item) => (
-		<a href={item.detail} class="project-item border-bottom">
+		<article class="project-item border-bottom">
 			<div class="project-header">
 				<div class="project-title">
-					<h3>
+					<a href={item.detail} class="project-title-link">
+						<h3>
 						<svg
 							viewBox="0 0 24 25"
 							class="project-title-pre-icon"
@@ -40,11 +41,12 @@ const images = import.meta.glob<{ default: ImageMetadata }>(
 							</>{" "}
 						</svg>{" "}
 						{item.title}
-					</h3>
+						</h3>
+					</a>
 					{item.title_en && <p class="font-type">{item.title_en}</p>}
 				</div>
 				<div class="project-icon">
-					<div class="icon">
+					<a href={item.detail} class="icon" aria-label={`打开 ${item.title}`}>
 						<svg
 							width="18"
 							height="18"
@@ -57,9 +59,26 @@ const images = import.meta.glob<{ default: ImageMetadata }>(
 								fill="var(--color-100)"
 							/>
 						</svg>
-					</div>
+					</a>
 				</div>
 			</div>
+			{item.videos && item.videos.length > 0 && (
+				<div class="project-body">
+					<div class="project-video-list">
+						{item.videos.map((video) => (
+							<div class="project-video">
+								<iframe
+									src={video.src}
+									title={video.title || item.title}
+									loading="lazy"
+									allow="autoplay; fullscreen; picture-in-picture"
+									allowfullscreen
+								/>
+							</div>
+						))}
+					</div>
+				</div>
+			)}
 			{item.cover && (
 				<div class="project-body">
 					<div class="project-cover">
@@ -88,7 +107,7 @@ const images = import.meta.glob<{ default: ImageMetadata }>(
 				</div>
 				<div class="project-date">{item.date?.split("-")[0]}</div>
 			</div>
-		</a>
+		</article>
 	))
 }
 
@@ -105,6 +124,7 @@ const images = import.meta.glob<{ default: ImageMetadata }>(
 			margin-bottom: 24px;
 			overflow: hidden;
 			transition: all 0.25s ease-in-out;
+			color: inherit;
 			&:nth-child(n):hover{
 				background: var(--color-yellow);
 			}
@@ -144,6 +164,10 @@ const images = import.meta.glob<{ default: ImageMetadata }>(
 				padding-left: 4px;
 			}
 		}
+		&-title-link {
+			display: inline-block;
+			text-decoration: none;
+		}
 		&-icon {
 			align-content: center;
 			align-items: center;
@@ -176,6 +200,25 @@ const images = import.meta.glob<{ default: ImageMetadata }>(
 			display: flex;
 			justify-content: flex-start;
 			flex-wrap: nowrap;
+		}
+		&-video-list {
+			display: grid;
+			gap: 12px;
+			grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+			width: 100%;
+		}
+		&-video {
+			aspect-ratio: 16 / 9;
+			background: #000;
+			border: 1px solid var(--border);
+			border-radius: 5px;
+			overflow: hidden;
+			iframe {
+				border: 0;
+				display: block;
+				height: 100%;
+				width: 100%;
+			}
 		}
 		&-figure {
 			position: relative;
