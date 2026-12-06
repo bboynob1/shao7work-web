@@ -26,4 +26,13 @@ export const projectItems: ProjectItem[] = [
 		cover: ['cover/cover-todo.jpg'],
 		tags: ['TEMPLATE'],
 	},
+		{
+    title: '2D 像素风 RPG 学习记录',
+	title_en: 'Godot',
+	description: 'Godot 2D RPG 学习记录	。',
+    date: '2026-12-06',
+    detail: '/detail/Godot2DRpg_01/',
+    cover: ['cover/godot_icon.png'],
+    tags: ['Godot', '2D', 'RPG'],
+	},
 ];
